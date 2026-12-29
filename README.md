@@ -10,28 +10,27 @@
 
 ### Step 1: Sign up
 
-![Sign up](screenshots/01-signup.png)
+![Sign up](01-signup.png)
 
 ### Step 2: Log in
 
-![Log in](screenshots/02-login.png)
+![Log in](02-login.png)
 
 ### Step 3: Dashboard: timer, boss and tasks
 
-![Dashboard: timer, boss and tasks](screenshots/03-dashboard.png)
+![Dashboard: timer, boss and tasks](03-dashboard.png)
 
 ### Step 4: AI coach
 
-![AI coach](screenshots/04-coach.png)
+![AI coach](04-coach.png)
 
 ### Step 5: Leaderboard
 
-![Leaderboard](screenshots/05-leaderboard.png)
+![Leaderboard](05-leaderboard.png)
 
 ### Step 6: Study rooms
 
-![Study rooms](screenshots/06-rooms.png)
-
+![Study rooms](06-rooms.png)
 ---
 
 ## What this project does (architecture)
